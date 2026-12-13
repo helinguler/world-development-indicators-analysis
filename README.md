@@ -1,23 +1,46 @@
-# Exploratory Data Visualization of World Development Indicators
+# Data Visualization of World Development Indicators (2000–2023)
 
-Data Visualization course, Assignment 2: exploratory and interactive visualization of a world economy dataset, combined with machine learning (classification and clustering).
+How has the world developed since 2000, and what separates rich countries from poor ones? This project explores these questions with interactive charts and two machine learning methods, using open data from the World Bank.
+
+[**Open the notebook in Google Colab**](https://colab.research.google.com/github/helinguler/world-development-indicators-analysis/blob/main/wdi_analysis.ipynb), then choose **Runtime → Run all**. The charts are interactive, so they only appear after the notebook has been run.
+
+## Data
+
+- **Source:** World Bank, [World Development Indicators](https://databank.worldbank.org/source/world-development-indicators) (CC BY 4.0), downloaded on 25 November 2026
+- **Raw data:** 217 economies × 24 years, 18 indicators on economy, people, health and education, infrastructure and land
+- **After cleaning:** 159 economies, 17 indicators, 3,816 rows
+
+## Visualizations
+
+| # | Chart | What it shows |
+|---|---|---|
+| 1 | Animated world map | Income per person in every country, year by year |
+| 2 | Treemap | Size and growth of each economy |
+| 3 | Small multiples | How the 2008–09 and 2020 crises hit each region |
+| 4 | Animated bubble chart | Income and life expectancy |
+| 5 | Clustered heatmap | Which indicators move together |
+| 6 | Line chart with a peer band | Türkiye compared with similar countries |
+| 7 | Confusion matrices and feature importance | How well income groups can be predicted |
+| 8 | Parallel coordinates | Groups of countries with similar profiles |
+
+All charts except the heatmap are interactive.
+
+## Machine learning
+
+- **Classification:** Logistic Regression and Random Forest predict a country's income group without using any income data. Both classify about 75 % of the test data correctly.
+- **Clustering:** K-Means finds four groups of countries: three levels of development and a small group of economies in crisis.
 
 ## Files
 
 | File | Description |
 |---|---|
-| `wdi_analysis.ipynb` | Main notebook: data loading, preprocessing, visualizations, machine learning |
-| `fetch_wdi.py` | Downloads the dataset from the World Bank API |
-| `data/wdi_2000_2023.csv` | Dataset snapshot (downloaded 25 Nov 2026) |
+| `wdi_analysis.ipynb` | The full analysis |
+| `data/wdi_2000_2023.csv` | The dataset used in the notebook |
+| `fetch_wdi.py` | Downloads a fresh copy of the data from the World Bank API |
 
-## Dataset
-
-- **Source:** World Bank, [World Development Indicators](https://data.worldbank.org) (licence: CC BY 4.0)
-- **Coverage:** 217 economies × 24 years (2000–2023) = 5,208 rows, 25 columns
-- **Columns:** country, ISO3 code, region, income group, latitude/longitude, year and 18 indicators (GDP, growth, inflation, unemployment, life expectancy, education and health spending, trade, FDI, electricity access, internet use, arable land, urbanisation, fertility, under-5 mortality)
-
-To download a fresh copy:
+## Run it locally
 
 ```bash
-python fetch_wdi.py
+pip install jupyter numpy pandas scipy scikit-learn matplotlib seaborn plotly
+jupyter notebook wdi_analysis.ipynb
 ```
