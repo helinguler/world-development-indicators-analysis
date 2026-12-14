@@ -18,7 +18,7 @@ How has the world developed since 2000, and what separates rich countries from p
 | 2 | Treemap | Size and growth of each economy |
 | 3 | Small multiples | How the 2008–09 and 2020 crises hit each region |
 | 4 | Animated bubble chart | Income and life expectancy |
-| 5 | Correlation heatmap | Which indicators move together |
+| 5 | Correlation heatmap | Which indicators are linked across countries |
 | 6 | Line chart with a peer band | Türkiye compared with similar countries |
 | 7 | Confusion matrices and feature importance | How well income groups can be predicted |
 | 8 | Parallel coordinates | Groups of countries with similar profiles |
