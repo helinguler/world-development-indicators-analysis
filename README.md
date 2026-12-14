@@ -2,7 +2,7 @@
 
 How has the world developed since 2000, and what separates rich countries from poor ones? This project explores these questions with interactive charts and two machine learning methods, using open data from the World Bank.
 
-[**Open the notebook in Google Colab**](https://colab.research.google.com/github/helinguler/world-development-indicators-analysis/blob/main/wdi_analysis.ipynb), then choose **Runtime → Run all**. The charts are interactive, so they only appear after the notebook has been run.
+[**Open the notebook in Google Colab**](https://colab.research.google.com/github/helinguler/world-development-indicators-analysis/blob/main/wdi_analysis.ipynb). The charts are saved in the notebook, so you can use them right away. To run the code yourself, choose **Runtime → Run all**.
 
 ## Data
 
